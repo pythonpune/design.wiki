@@ -1,34 +1,100 @@
 # The PythonPune Logo
 
+The PythonPune logo is proud symbol of PythonPune community. It is
+licensed under a Creative Commons Attribution-ShareAlike 4.0
+International license. The different sizes and resolutions of logo is
+available
+[here](https://github.com/pythonpune/design/tree/master/logo), please
+DO NOT use images from this page.
+
+
 ## PythonPune Standard Logo
+
+This is the standard logo with word mark and should be used whenever
+the PythonPune brand is to be included in any content.
+
+![PythoPune Standard Logo](./images/pythonpune-standard.png)
+
 
 ## The Logotype
 
+This is standard word mark that should be used whenever the PythonPune
+brand is included in any content.
+
+![PythonPune Logotype](./images/pythonpune-logotype.png)
+
+
 ## The Symbol (Shaniwar Wada<sup>1</sup> and Snakes)
+
+This is PythonPune logo representing Shaniwar Wada of Pune with snakes
+around it and may be used without the word mark.
+
+![PythonPune Shaniwarwada symbol](./images/pythonpune-shaniwarwada.png)
+
 
 ## Greyscale Logo
 
+Grey colored PythonPune logo may be used in greyscale production.
+
 ## Use on Dark Background
+
+The PythonPune logo on dark black background:
+
 
 ## Use on Light Background
 
+The PythonPune logo on white background:
+
 ## One color Logo
 
+The one color logo in white and black may be used.
+
 ## Clear Space
+
+Our logo need breathing room! This is important when our logo is nearby other logos.
 
 ## Typeface
 
 ### Font
 
+Bree Serif is typeface used in the logotype. We recommend the Bree
+Serif font to the PythonPune logo. It is openly licensed and freely
+distributed. Do not use other fonts in logo.
+
 ### Color Palette
 
 ## Permitted Logo Variants
 
+Work in progress.
+
 ## PythonPune Sub-Logos: Logo with other elements
 
+These templates may be used for different teams and activities around
+PythonPune community.
+
 # Bad Logo Usage
+
+## Never stray from the Color Palette
+
+## Never switch the Colors
+
+## Never Use the Design on Similarly-Colored Backgrounds
+
+## Never Rearrange Elements of the Design
+
+## Never Stretch or Distort the Logo
+
+## Never Alter or Add Elements to the Logo
+
+## Don't attempt to replicate the logos
+
+Do not attempt to redraw the logos or otherwise recreate them. This
+could result in unauthorized logo variations getting spread around,
+and although we know your intentions are quite good, this will cause
+problems that are difficult to resolve. Be smart, and [use the right
+logos](https://github.com/pythonpune/design/tree/master/logo)!
 
 
 # Notes
 
-1: Shaniwar Wada is a historical fortification and the pride of Pune City. Read more at [Shaniwar Wada on wikipedia](https://en.wikipedia.org/wiki/Shaniwar_Wada)
+1: Shaniwar Wada is a historical fortification and the pride of Pune City. Read more at [Shaniwar Wada on Wikipedia](https://en.wikipedia.org/wiki/Shaniwar_Wada)
