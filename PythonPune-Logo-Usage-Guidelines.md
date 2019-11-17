@@ -105,6 +105,18 @@ Work in progress.
 These templates may be used for different teams and activities around
 PythonPune community.
 
+<table>
+<tr>
+<td><img alt="PythonPune Community" src="./images/pythonpune-community.png"></td>
+<td><img alt="PythonPune Meetups" src="./images/pythonpune-meetups.png"></td>
+<td><img alt="PythonPune Design Team" src="./images/pythonpune-design-team.png"></td></tr>
+<tr>
+<td><img alt="PythonPune Organiser" src="./images/pythonpune-organiser.png"></td>
+<td><img alt="PythonPune Speaker" src="./images/pythonpune-speaker.png"></td>
+<td><img alt="PythonPune Volunteer" src="./images/pythonpune-volunteer.png"></td>
+</tr>
+</table>
+
 # Bad Logo Usage
 
 ## Never stray from the Color Palette
