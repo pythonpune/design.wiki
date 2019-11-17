@@ -71,6 +71,9 @@ The one color logo in white and black may be used.
 
 Our logo need breathing room! This is important when our logo is nearby other logos.
 
+![PythonPune Clear Space Image](./images/pythonpune-clear-space.png)
+
+
 ## Typeface
 
 ### Font
