@@ -109,15 +109,28 @@ PythonPune community.
 
 ## Never stray from the Color Palette
 
+![Image color strayed](./images/logo-color-strayed.png)
+
 ## Never switch the Colors
+
+![Image color switch](./images/logo-color-switch.png)
 
 ## Never Use the Design on Similarly-Colored Backgrounds
 
+![Image same background as logo color](./images/logo-color-same-background.png)
+
 ## Never Rearrange Elements of the Design
+
+![Image logo elements rearrange](./images/logo-rearrange-elements.png)
 
 ## Never Stretch or Distort the Logo
 
+![Image logo stretched](./images/logo-stretched.png)
+
 ## Never Alter or Add Elements to the Logo
+
+![Image logo altered](./images/logo-altered.png)
+
 
 ## Don't attempt to replicate the logos
 
