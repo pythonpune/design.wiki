@@ -87,6 +87,15 @@ distributed. Do not use other fonts in logo.
 
 ### Color Palette
 
+<table>
+<tr><th></th><th colspan="4">Display Colors</th><th colspan="4">Print Colors</th></tr>
+<tr><td>Name</td><td>R</td><td>G</td><td>B</td><td>Hex</td><td>C</td><td>M</td><td>Y</td><td>K</td></tr>
+<tr><td>Blue</td><td>48</td><td>105</td><td>152</td><td>#306998</td><td>68</td><td>31</td><td>0</td><td>40</td></tr>
+<tr><td>Yellow</td><td>255</td><td>214</td><td>63</td><td>#ffd63f</td><td>0</td><td>16</td><td>75</td><td>0</td></tr>
+
+<tr><td>Grey</td><td>100</td><td>100</td><td>100</td><td>#646464</td><td>0</td><td>0</td><td>0</td><td>61</td></tr>
+</table>
+
 ## Permitted Logo Variants
 
 Work in progress.
