@@ -36,18 +36,36 @@ around it and may be used without the word mark.
 
 Grey colored PythonPune logo may be used in greyscale production.
 
+![PythonPune Greysclae image](./images/pythonpune-greyscale.png)
+
+
 ## Use on Dark Background
 
-The PythonPune logo on dark black background:
+For dark background situation, use the following treatment of the logo:
+
+![PythonPune logo on dark background](./images/pythonpune-dark-background.png)
 
 
 ## Use on Light Background
 
 The PythonPune logo on white background:
 
+![PythonPune logo on white background](./images/pythonpune-standard.png)
+
+
 ## One color Logo
 
 The one color logo in white and black may be used.
+
+<table>
+<tr>
+<th>white</th>
+<th>Black</th></tr>
+<tr>
+<td><img alt="PythonPune white logo" src="./images/pythonpune-white-logo.png"> </td>
+<td><img alt="PythonPune white logo" src="./images/pythonpune-black-logo.png"> </td></tr>
+</table>
+
 
 ## Clear Space
 
