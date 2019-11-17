@@ -82,6 +82,9 @@ Bree Serif is typeface used in the logotype. We recommend the Bree
 Serif font to the PythonPune logo. It is openly licensed and freely
 distributed. Do not use other fonts in logo.
 
+![Bree Serif Font](./images/bree-serif-font.png)
+
+
 ### Color Palette
 
 ## Permitted Logo Variants
