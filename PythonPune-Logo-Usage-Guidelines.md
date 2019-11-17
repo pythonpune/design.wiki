@@ -41,9 +41,13 @@ Grey colored PythonPune logo may be used in greyscale production.
 
 ## Use on Dark Background
 
-For dark background situation, use the following treatment of the logo:
+For dark background situation, use the following treatment of the logos:
 
-![PythonPune logo on dark background](./images/pythonpune-dark-background.png)
+<table>
+<tr>
+<th><img alt="PythonPune logo on dark background" src="./images/pythonpune-dark-background.png"></th>
+<th><img alt="PythonPune logo on dark background" src="./images/pythonpune-white-logo.png"></th></tr>
+</table>
 
 
 ## Use on Light Background
