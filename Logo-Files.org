@@ -1,0 +1,23 @@
+* PythonPune Logo Files
+
+Download PythonPune logo files from this page. All of the images have transparent backgrounds. Use your browser's 'save as' mechanism to copy the files to your system. Checkout [[https://github.com/pythonpune/design/wiki/PythonPune-Logo-Usage-Guidelines][logo usage guidelines]] page.
+
+** Symbol only
+
+| *100 x 100*    |  *600x 600*  |   *1000 x 1000*    |
+| [[https://github.com/pythonpune/design/blob/master/logo/symbol/PythonPune_symbol_100X100_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/symbol/PythonPune_symbol_600X600_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/symbol/PythonPune_symbol_1000X1000_90dpi.png]] |
+
+** Full logo
+
+| *100 x 100*    |  *600x 600*  |   *1000 x 1000*    |
+| [[https://github.com/pythonpune/design/blob/master/logo/full-logo/PythonPune_logo_100X100_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/full-logo/PythonPune_logo_600X600_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/full-logo/PythonPune_logo_1000X1000_90dpi.png]] |
+
+** Single Color
+
+| *White*    |  *Grey*  |   *Black*    |
+| [[https://github.com/pythonpune/design/blob/master/logo/monocolor/PythonPune_logo_white_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/monocolor/PythonPune_logo_grey_90dpi.png]] | [[https://github.com/pythonpune/design/blob/master/logo/monocolor/PythonPune_logo_black_90dpi.png]] |
+
+** Text only
+
+[[https://github.com/pythonpune/design/blob/master/logo/logotype/PythonPune_logotype_90dpi.png]]
+
